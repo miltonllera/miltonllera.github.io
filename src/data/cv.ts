@@ -51,7 +51,7 @@ export const siteConfig = {
   name: "Milton Llera Montero, PhD",
   shortName: "Milton L. Montero",
   title: "Milton Llera Montero | Academic Website",
-  description: "Researcher studying mechanisms that support generalization and adaptability in biological and artificial systems.",
+  description: "Machine Learning, AI and Cognitive Science researcher based in Miami, FL specializing in compositional generalization, representation learning, adaptive neural architectures, and model evaluation.",
   avatarPlaceholderText: "MLM",
   showBlog: false, // Initially hidden as requested; set to true when ready
   emails: [
@@ -67,7 +67,7 @@ export const siteConfig = {
   ]
 };
 
-export const summaryText = `I am broadly interested in the mechanisms that support generalization and adaptability in both biological and artificial systems. Specifically, my research has covered a broad range of topics including Cognitive Science, Computer Vision, Artificial Life and Synthetic Biology. Recently, I was a Postdoctoral Researcher at the REAL Lab with Sebastian Risi studying theoretical models of self-organization in the context of biological development. Previously I completed my PhD in Psychology at the University of Bristol under the supervision of Jeffrey Bowers, Rui Ponte Costa, and Gaurav Malhotra, where I studied the combinatorial generalization properties and (dis)similarities between humans and Deep Learning models of vision. My work combines computational modeling, mainly using Deep Learning, along with behavioral and mechanistic interpretability approaches to answer fundamental questions in the aforementioned domains of inquiry.`;
+export const summaryText = `Machine Learning, AI and Cognitive Science researcher specializing in compositional and out-of-distribution generalization, representation learning, adaptive neural architectures, and mechanistic and behavioral evaluation of deep neural networks. Experienced in designing controlled benchmarks and training models in PyTorch and JAX across Computer Vision, Representation Learning, Reinforcement Learning, and Neuroevolution, and in using interpretability methods to understand the internal workings of modern AI systems across these domains.`;
 
 export const researchLines: ResearchLine[] = [
   {

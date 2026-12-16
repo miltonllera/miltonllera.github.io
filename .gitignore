@@ -28,6 +28,7 @@ cv/*.fls
 cv/*.fdb_latexmk
 cv/*.synctex.gz
 
-# Allow public/cv.pdf even if global gitignore ignores *.pdf
+# Allow public PDFs even if global gitignore ignores *.pdf
 !public/cv.pdf
+!public/resume.pdf
 
