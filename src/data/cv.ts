@@ -67,7 +67,7 @@ export const siteConfig = {
   ]
 };
 
-export const summaryText = `Machine Learning, AI and Cognitive Science researcher specializing in compositional and out-of-distribution generalization, representation learning, adaptive neural architectures, and mechanistic and behavioral evaluation of deep neural networks. Experienced in designing controlled benchmarks and training models in PyTorch and JAX across Computer Vision, Representation Learning, Reinforcement Learning, and Neuroevolution, and in using interpretability methods to understand the internal workings of modern AI systems across these domains.`;
+export const summaryText = `Machine Learning, AI, and Cognitive Science researcher specializing in out-of-distribution and compositional generalization, reinforcement learning and evolutionary optimization, learning dynamics, and rigorous behavioral and mechanistic evaluation of deep neural networks and LLM-based agents. Experienced in designing controlled benchmarks, ablation studies, and reproducible training pipelines in PyTorch and JAX across Reinforcement Learning, Representation Learning, Computer Vision, Neuroevolution, Program Synthesis, and LLM Interpretability, translating empirical findings on model behavior into stronger reasoning, generalization, and adaptive capabilities.`;
 
 export const researchLines: ResearchLine[] = [
   {
