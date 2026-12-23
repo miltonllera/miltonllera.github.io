@@ -2,7 +2,7 @@
 
 # Milton Llera Montero, PhD
 
-Miami, FL, USA · Remote / Open to travel
+Miami, FL, USA
 
 [milton.llera@icloud.com](mailto:milton.llera@icloud.com) · [Personal Site](https://mlmontero.com) · [Google Scholar](https://scholar.google.com/citations?user=mTcxP70AAAAJ&hl=en) · [GitHub](https://www.github.com/miltonllera) · [LinkedIn](https://www.linkedin.com/in/milton-l-montero/)
 
@@ -10,7 +10,7 @@ Miami, FL, USA · Remote / Open to travel
 
 ## Research Summary
 
-Machine Learning, AI, and Cognitive Science researcher specializing in **out-of-distribution and compositional generalization, reinforcement learning and evolutionary optimization, learning dynamics,** and **rigorous behavioral and mechanistic evaluation of deep neural networks and LLM-based agents**. Experienced in designing controlled benchmarks, ablation studies, and reproducible training pipelines in **PyTorch** and **JAX** across Reinforcement Learning, Representation Learning, Computer Vision, Neuroevolution, Program Synthesis, and LLM Interpretability, translating empirical findings on model behavior into stronger reasoning, generalization, and adaptive capabilities.
+Machine Learning, AI, and Cognitive Science researcher specializing in **out-of-distribution and compositional generalization, reinforcement learning and evolutionary optimization, learning dynamics, and rigorous behavioral and mechanistic evaluation of deep neural networks and LLM-based agents. Experienced in designing controlled benchmarks, ablation studies, and reproducible training pipelines in **PyTorch** and **JAX** across Reinforcement Learning, Representation Learning, Computer Vision, Neuroevolution, Program Synthesis, and LLM Interpretability, translating empirical findings on model behavior into stronger reasoning, generalization, and adaptive capabilities.
 
 ## Technical Skills
 
