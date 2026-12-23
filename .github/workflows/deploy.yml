@@ -18,23 +18,11 @@ concurrency:
 
 jobs:
   build:
-    name: Build CV PDF and Astro Site
+    name: Build PDFs and Astro Site
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Compile LaTeX CV
-        uses: xu-cheng/latex-action@v3
-        with:
-          root_file: cv.tex
-          working_directory: cv
-          args: -pdf -file-line-error -interaction=nonstopmode
-
-      - name: Copy compiled CV PDF to public directory
-        run: |
-          mkdir -p public
-          cp cv/cv.pdf public/cv.pdf
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -44,6 +32,9 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Build CV and Resume PDFs from Markdown
+        run: npm run build:pdfs
 
       - name: Build Astro site
         run: npm run build
